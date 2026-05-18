@@ -17,7 +17,7 @@ export default function Home() {
     setResult(null);
 
     try {
-      const response = await fetch("http://127.0.0.1:8000/audit-seo", {
+      const response = await fetch("https://seo-audit-api-tlho.onrender.com", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
